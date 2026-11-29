@@ -2,110 +2,6 @@
   "hinweis": "Ereignis-Liste für den Wächter auf dem Agenturserver. Wird vom Trading-Radar gepflegt. Keine Zugangsdaten, kein ntfy-Thema.",
   "watches": [
     {
-      "id": "ttwo-gta6-rekordzahlen-ir-liste",
-      "url": "https://ir.take2games.com/news-releases",
-      "type": "regex",
-      "pattern": "/(?:Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+VI|GTA\\s?(?:VI|6))\\b(?:(?!Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+V\\b|GTA\\s?V\\b|franchise|Red Dead|NBA|net bookings|net revenue|quarter|results|guidance|outlook|fiscal|Sensor Tower|estimat|forecast|expect|&lt;|\\n\\s*\\n)[^<])*?(?|((?:[3-9]\\d|[1-9]\\d{2,})(?:[.,]\\d+)?\\s*million)\\s+(?:units|copies|players)|(\\$\\s?(?:[3-9]|[1-9]\\d+)(?:\\.\\d+)?\\s*billion))/isu",
-      "active_from": "2026-11-20T07:20:00+01:00",
-      "active_until": "2026-11-24T23:59:00+01:00",
-      "title": "GTA VI: Rekord-Verkaufszahlen offiziell",
-      "message": "Take-Two meldet offiziell {wert} – klar über der Schätzung von Sensor Tower (24,6 Mio. Stück / 2,36 Mrd. $, ca. 2,15 Mrd. €). TTWO-Kurs jetzt prüfen, nicht blind kaufen. (Muster ungetestet)",
-      "manuell": true
-    },
-    {
-      "id": "ttwo-gta6-rekordzahlen-ir-rss",
-      "url": "https://ir.take2games.com/rss/news-releases.xml",
-      "type": "regex",
-      "pattern": "/(?:Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+VI|GTA\\s?(?:VI|6))\\b(?:(?!Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+V\\b|GTA\\s?V\\b|franchise|Red Dead|NBA|net bookings|net revenue|quarter|results|guidance|outlook|fiscal|Sensor Tower|estimat|forecast|expect|&lt;|\\n\\s*\\n)[^<])*?(?|((?:[3-9]\\d|[1-9]\\d{2,})(?:[.,]\\d+)?\\s*million)\\s+(?:units|copies|players)|(\\$\\s?(?:[3-9]|[1-9]\\d+)(?:\\.\\d+)?\\s*billion))/isu",
-      "active_from": "2026-11-20T07:20:00+01:00",
-      "active_until": "2026-11-24T23:59:00+01:00",
-      "title": "GTA VI: Rekord-Verkaufszahlen offiziell",
-      "message": "Take-Two meldet offiziell {wert} – klar über der Schätzung von Sensor Tower (24,6 Mio. Stück / 2,36 Mrd. $, ca. 2,15 Mrd. €). TTWO-Kurs jetzt prüfen, nicht blind kaufen. (Muster ungetestet)",
-      "manuell": true
-    },
-    {
-      "id": "ttwo-gta6-zahlen-da-ir-liste",
-      "url": "https://ir.take2games.com/news-releases",
-      "type": "regex",
-      "pattern": "/(?:Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+VI|GTA\\s?(?:VI|6))\\b(?:(?!Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+V\\b|GTA\\s?V\\b|franchise|Red Dead|NBA|net bookings|net revenue|quarter|results|guidance|outlook|fiscal|Sensor Tower|estimat|forecast|expect|&lt;|\\n\\s*\\n)[^<])*?(?|(\\d{1,3}(?:[.,]\\d+)?\\s*million)\\s+(?:units|copies|players)|(\\$\\s?\\d{1,4}(?:\\.\\d+)?\\s*(?:billion|million)))/isu",
-      "active_from": "2026-11-20T07:20:00+01:00",
-      "active_until": "2026-11-24T23:59:00+01:00",
-      "title": "GTA VI: offizielle Zahlen da",
-      "message": "Take-Two nennt offizielle Zahlen: {wert}. Zum Vergleich Sensor-Tower-Schätzung: 24,6 Mio. Stück / 2,36 Mrd. $ (ca. 2,15 Mrd. €). TTWO-Kurs prüfen. (Muster ungetestet)",
-      "manuell": true
-    },
-    {
-      "id": "ttwo-gta6-zahlen-da-ir-rss",
-      "url": "https://ir.take2games.com/rss/news-releases.xml",
-      "type": "regex",
-      "pattern": "/(?:Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+VI|GTA\\s?(?:VI|6))\\b(?:(?!Grand Theft Auto(?:\\s*(?:®|&reg;|&#174;))?\\s+V\\b|GTA\\s?V\\b|franchise|Red Dead|NBA|net bookings|net revenue|quarter|results|guidance|outlook|fiscal|Sensor Tower|estimat|forecast|expect|&lt;|\\n\\s*\\n)[^<])*?(?|(\\d{1,3}(?:[.,]\\d+)?\\s*million)\\s+(?:units|copies|players)|(\\$\\s?\\d{1,4}(?:\\.\\d+)?\\s*(?:billion|million)))/isu",
-      "active_from": "2026-11-20T07:20:00+01:00",
-      "active_until": "2026-11-24T23:59:00+01:00",
-      "title": "GTA VI: offizielle Zahlen da",
-      "message": "Take-Two nennt offizielle Zahlen: {wert}. Zum Vergleich Sensor-Tower-Schätzung: 24,6 Mio. Stück / 2,36 Mrd. $ (ca. 2,15 Mrd. €). TTWO-Kurs prüfen. (Muster ungetestet)",
-      "manuell": true
-    },
-    {
-      "id": "dell-zahlen-2026-11-24",
-      "type": "sec8k",
-      "ticker": "DELL",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-11-24T21:55:00+01:00",
-      "active_until": "2026-11-25T00:30:00+01:00",
-      "title": "DELL: Zahlen-8-K da",
-      "message": "Dell-Zahlen bei der SEC ({zeit}). Erwartet: ca. 50,6 Mrd. $ Umsatz (ca. 46 Mrd. €), Gewinn je Aktie ca. 6,63 $. KI-Server-Auftragsbestand ansehen: {link}"
-    },
-    {
-      "id": "adsk-zahlen-2026-11-24",
-      "type": "sec8k",
-      "ticker": "ADSK",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-11-24T21:55:00+01:00",
-      "active_until": "2026-11-25T00:30:00+01:00",
-      "title": "ADSK: Zahlen-8-K da",
-      "message": "Autodesk-Zahlen bei der SEC ({zeit}). Umsatz um 2,13 Mrd. $ (ca. 1,9 Mrd. €) erwartet, vor allem Ausblick prüfen: {link}"
-    },
-    {
-      "id": "wday-zahlen-2026-11-24",
-      "type": "sec8k",
-      "ticker": "WDAY",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-11-24T21:55:00+01:00",
-      "active_until": "2026-11-25T00:30:00+01:00",
-      "title": "WDAY: Zahlen-8-K da",
-      "message": "Workday-Zahlen bei der SEC ({zeit}). Abo-Umsatz über 2,515 Mrd. $ (ca. 2,29 Mrd. €) = über eigener Prognose. Ausblick prüfen: {link}"
-    },
-    {
-      "id": "hpq-zahlen-2026-11-24",
-      "type": "sec8k",
-      "ticker": "HPQ",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-11-24T21:55:00+01:00",
-      "active_until": "2026-11-25T00:30:00+01:00",
-      "title": "HPQ: Zahlen-8-K da",
-      "message": "HP-Zahlen bei der SEC ({zeit}). Eigene Prognose: Gewinn je Aktie 0,69–0,79 $ (ca. 0,63–0,72 €). Ausblick fürs neue Jahr prüfen: {link}"
-    },
-    {
-      "id": "ntnx-zahlen-2026-11-24",
-      "type": "sec8k",
-      "ticker": "NTNX",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-11-24T21:55:00+01:00",
-      "active_until": "2026-11-24T23:35:00+01:00",
-      "title": "NTNX: Zahlen-8-K da",
-      "message": "Nutanix-Zahlen bei der SEC ({zeit}). Erwartet: Gewinn je Aktie ca. 0,29 $ (ca. 0,26 €). Ausblick prüfen: {link}"
-    },
-    {
       "id": "mrvl-zahlen-2026-12-01",
       "type": "sec8k",
       "ticker": "MRVL",
@@ -332,6 +228,42 @@
       "active_until": "2026-12-02T01:30:00+01:00",
       "title": "ASAN: Zahlen-8-K da",
       "message": "Asana hat Zahlen gemeldet ({zeit}). Wichtig: Umsatzwachstum und Ausblick – Link: {link}"
+    },
+    {
+      "id": "ncno-zahlen-2026-12-01",
+      "type": "sec8k",
+      "ticker": "NCNO",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-01T21:55:00+01:00",
+      "active_until": "2026-12-02T01:30:00+01:00",
+      "title": "NCNO: Zahlen-8-K da",
+      "message": "nCino hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Bank-Software: Umsatz und Jahresausblick prüfen: {link}"
+    },
+    {
+      "id": "ntsk-zahlen-2026-12-02",
+      "type": "sec8k",
+      "ticker": "NTSK",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-02T21:55:00+01:00",
+      "active_until": "2026-12-03T01:30:00+01:00",
+      "title": "NTSK: Zahlen-8-K da",
+      "message": "Netskope hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cybersicherheit: Jahres-Abo-Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "ttan-zahlen-2026-12-03",
+      "type": "sec8k",
+      "ticker": "TTAN",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-03T21:55:00+01:00",
+      "active_until": "2026-12-04T01:30:00+01:00",
+      "title": "TTAN: Zahlen-8-K da",
+      "message": "ServiceTitan hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Handwerksbetriebe: Umsatz und Ausblick prüfen: {link}"
     }
   ]
 }
