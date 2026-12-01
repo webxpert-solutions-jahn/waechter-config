@@ -264,6 +264,66 @@
       "active_until": "2026-12-04T01:30:00+01:00",
       "title": "TTAN: Zahlen-8-K da",
       "message": "ServiceTitan hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Handwerksbetriebe: Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "snps-zahlen-2026-12-08",
+      "type": "sec8k",
+      "ticker": "SNPS",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-08T21:55:00+01:00",
+      "active_until": "2026-12-09T01:30:00+01:00",
+      "title": "SNPS: Zahlen-8-K da",
+      "message": "Synopsys hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Chip-Entwicklung: Umsatz und Jahresausblick prüfen, Telefonkonferenz 23:00: {link}"
+    },
+    {
+      "id": "saic-zahlen-2026-12-03",
+      "type": "sec8k",
+      "ticker": "SAIC",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-03T10:00:00+01:00",
+      "active_until": "2026-12-03T15:35:00+01:00",
+      "title": "SAIC: Zahlen-8-K da",
+      "message": "SAIC hat die Quartalszahlen bei der SEC eingereicht ({zeit}). IT-Dienstleister für den US-Staat: Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "navn-zahlen-2026-12-08",
+      "type": "sec8k",
+      "ticker": "NAVN",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-08T21:55:00+01:00",
+      "active_until": "2026-12-09T01:30:00+01:00",
+      "title": "NAVN: Zahlen-8-K da",
+      "message": "Navan hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Geschäftsreisen: Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "brze-zahlen-2026-12-08",
+      "type": "sec8k",
+      "ticker": "BRZE",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-08T21:55:00+01:00",
+      "active_until": "2026-12-09T01:30:00+01:00",
+      "title": "BRZE: Zahlen-8-K da",
+      "message": "Braze hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Marketing-Software: Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "ai-zahlen-2026-12-02",
+      "type": "sec8k",
+      "ticker": "AI",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-02T21:55:00+01:00",
+      "active_until": "2026-12-03T01:30:00+01:00",
+      "title": "AI: Zahlen-8-K da",
+      "message": "C3.ai hat die Quartalszahlen bei der SEC eingereicht ({zeit}). KI-Software: Umsatz und Ausblick prüfen: {link}"
     }
   ]
 }
