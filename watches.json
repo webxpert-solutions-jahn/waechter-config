@@ -324,6 +324,30 @@
       "active_until": "2026-12-03T01:30:00+01:00",
       "title": "AI: Zahlen-8-K da",
       "message": "C3.ai hat die Quartalszahlen bei der SEC eingereicht ({zeit}). KI-Software: Umsatz und Ausblick prüfen: {link}"
+    },
+    {
+      "id": "avgo-zahlen-2026-12-09",
+      "type": "sec8k",
+      "ticker": "AVGO",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-09T21:55:00+01:00",
+      "active_until": "2026-12-09T23:40:00+01:00",
+      "title": "AVGO: Zahlen-8-K da",
+      "message": "Broadcom hat die Quartalszahlen bei der SEC eingereicht ({zeit}). KI-Chip-Umsatz und Ausblick prüfen, Telefonkonferenz 23:00; am selben Abend 20:00 Zinsentscheid der US-Notenbank: {link}"
+    },
+    {
+      "id": "adbe-zahlen-2026-12-09",
+      "type": "sec8k",
+      "ticker": "ADBE",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-09T21:55:00+01:00",
+      "active_until": "2026-12-10T01:30:00+01:00",
+      "title": "ADBE: Zahlen-8-K da",
+      "message": "Adobe hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Bild und Design: Umsatz und Jahresausblick prüfen (Termin war unbestätigt): {link}"
     }
   ]
 }
