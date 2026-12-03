@@ -372,6 +372,28 @@
       "active_until": "2026-12-09T15:35:00+01:00",
       "title": "PLAB: Zahlen-8-K da",
       "message": "Photronics hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Fotomasken für Chips: Umsatz und Ausblick prüfen, Telefonkonferenz 14:30: {link}"
+    },
+    {
+      "id": "cien-zahlen-2026-12-10",
+      "type": "sec8k",
+      "ticker": "CIEN",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-10T10:00:00+01:00",
+      "active_until": "2026-12-10T15:35:00+01:00",
+      "title": "CIEN: Zahlen-8-K da",
+      "message": "Ciena hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Glasfaser-Technik für KI-Rechenzentren: Umsatz und Jahresausblick prüfen, Telefonkonferenz 14:30; um 14:30 kommen auch die US-Inflationszahlen: {link}"
+    },
+    {
+      "id": "fed-zinsentscheid-2026-12-09",
+      "type": "contains",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "needle": "federal funds rate",
+      "active_from": "2026-12-09T19:55:00+01:00",
+      "active_until": "2026-12-09T21:30:00+01:00",
+      "title": "Fed: Zinsentscheid da",
+      "message": "Die US-Notenbank hat ihren Zinsentscheid veröffentlicht. Erwartet wird eine Erhöhung – steht etwas anderes drin, schwanken Nasdaq, Gold und Dollar stark. (Muster ungetestet)"
     }
   ]
 }
