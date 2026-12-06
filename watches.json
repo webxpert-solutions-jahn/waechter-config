@@ -2,126 +2,6 @@
   "hinweis": "Ereignis-Liste für den Wächter auf dem Agenturserver. Wird vom Trading-Radar gepflegt. Keine Zugangsdaten, kein ntfy-Thema.",
   "watches": [
     {
-      "id": "mrvl-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "MRVL",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-01T23:35:00+01:00",
-      "title": "MRVL: Zahlen-8-K da",
-      "message": "Marvell hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Ausblick für KI-Rechenzentrums-Chips prüfen, Telefonkonferenz 22:30: {link}"
-    },
-    {
-      "id": "crwd-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "CRWD",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-01T23:35:00+01:00",
-      "title": "CRWD: Zahlen-8-K da",
-      "message": "CrowdStrike hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Ausblick und neue Jahres-Abo-Umsätze prüfen, Telefonkonferenz 23:00: {link}"
-    },
-    {
-      "id": "crm-zahlen-2026-12-02",
-      "type": "sec8k",
-      "ticker": "CRM",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-02T21:55:00+01:00",
-      "active_until": "2026-12-02T23:35:00+01:00",
-      "title": "CRM: Zahlen-8-K da",
-      "message": "Salesforce hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Ausblick und KI-Agenten-Umsatz prüfen, Telefonkonferenz 23:00: {link}"
-    },
-    {
-      "id": "snow-zahlen-2026-12-02",
-      "type": "sec8k",
-      "ticker": "SNOW",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-02T21:55:00+01:00",
-      "active_until": "2026-12-02T23:35:00+01:00",
-      "title": "SNOW: Zahlen-8-K da",
-      "message": "Snowflake hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Produktumsatz und Ausblick prüfen, Telefonkonferenz 23:00: {link}"
-    },
-    {
-      "id": "okta-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "OKTA",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-01T23:35:00+01:00",
-      "title": "OKTA: Zahlen-8-K da",
-      "message": "Okta hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Ausblick prüfen, Telefonkonferenz 23:00: {link}"
-    },
-    {
-      "id": "zs-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "ZS",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "ZS: Zahlen-8-K da",
-      "message": "Zscaler hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cybersicherheit: Umsatz, Jahres-Abo-Umsätze und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "crdo-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "CRDO",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "CRDO: Zahlen-8-K da",
-      "message": "Credo hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Chip-Verbindungen für KI-Rechenzentren: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "ntap-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "NTAP",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "NTAP: Zahlen-8-K da",
-      "message": "NetApp hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Datenspeicher: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "box-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "BOX",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "BOX: Zahlen-8-K da",
-      "message": "Box hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cloud-Software: Umsatz und Jahresausblick prüfen: {link}"
-    },
-    {
-      "id": "mdb-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "MDB",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "MDB: Zahlen-8-K da",
-      "message": "MongoDB hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Datenbank-Software: Cloud-Umsatz (Atlas) und Ausblick prüfen: {link}"
-    },
-    {
       "id": "veev-zahlen-2026-12-03",
       "type": "sec8k",
       "ticker": "VEEV",
@@ -170,18 +50,6 @@
       "message": "DocuSign hat Zahlen gemeldet ({zeit}). Wichtig: Ausblick fürs nächste Quartal und Umsatzwachstum – Link zu den Zahlen: {link}"
     },
     {
-      "id": "gtlb-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "GTLB",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "GTLB: Zahlen-8-K da",
-      "message": "GitLab hat Zahlen gemeldet ({zeit}). Wichtig: Umsatzwachstum und Ausblick – Link: {link}"
-    },
-    {
       "id": "path-zahlen-2026-12-03",
       "type": "sec8k",
       "ticker": "PATH",
@@ -204,42 +72,6 @@
       "active_until": "2026-12-04T01:30:00+01:00",
       "title": "S: Zahlen-8-K da",
       "message": "SentinelOne hat Zahlen gemeldet ({zeit}). Wichtig: wiederkehrender Umsatz (ARR) und Ausblick – Link: {link}"
-    },
-    {
-      "id": "asan-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "ASAN",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "ASAN: Zahlen-8-K da",
-      "message": "Asana hat Zahlen gemeldet ({zeit}). Wichtig: Umsatzwachstum und Ausblick – Link: {link}"
-    },
-    {
-      "id": "ncno-zahlen-2026-12-01",
-      "type": "sec8k",
-      "ticker": "NCNO",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-01T21:55:00+01:00",
-      "active_until": "2026-12-02T01:30:00+01:00",
-      "title": "NCNO: Zahlen-8-K da",
-      "message": "nCino hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Bank-Software: Umsatz und Jahresausblick prüfen: {link}"
-    },
-    {
-      "id": "ntsk-zahlen-2026-12-02",
-      "type": "sec8k",
-      "ticker": "NTSK",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-02T21:55:00+01:00",
-      "active_until": "2026-12-03T01:30:00+01:00",
-      "title": "NTSK: Zahlen-8-K da",
-      "message": "Netskope hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cybersicherheit: Jahres-Abo-Umsatz und Ausblick prüfen: {link}"
     },
     {
       "id": "ttan-zahlen-2026-12-03",
@@ -266,18 +98,6 @@
       "message": "Synopsys hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Chip-Entwicklung: Umsatz und Jahresausblick prüfen, Telefonkonferenz 23:00: {link}"
     },
     {
-      "id": "saic-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "SAIC",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T10:00:00+01:00",
-      "active_until": "2026-12-03T15:35:00+01:00",
-      "title": "SAIC: Zahlen-8-K da",
-      "message": "SAIC hat die Quartalszahlen bei der SEC eingereicht ({zeit}). IT-Dienstleister für den US-Staat: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
       "id": "navn-zahlen-2026-12-08",
       "type": "sec8k",
       "ticker": "NAVN",
@@ -300,18 +120,6 @@
       "active_until": "2026-12-09T01:30:00+01:00",
       "title": "BRZE: Zahlen-8-K da",
       "message": "Braze hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Marketing-Software: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "ai-zahlen-2026-12-02",
-      "type": "sec8k",
-      "ticker": "AI",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-02T21:55:00+01:00",
-      "active_until": "2026-12-03T01:30:00+01:00",
-      "title": "AI: Zahlen-8-K da",
-      "message": "C3.ai hat die Quartalszahlen bei der SEC eingereicht ({zeit}). KI-Software: Umsatz und Ausblick prüfen: {link}"
     },
     {
       "id": "avgo-zahlen-2026-12-09",
