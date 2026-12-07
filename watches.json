@@ -153,7 +153,27 @@
       "active_from": "2026-12-14T21:55:00+01:00",
       "active_until": "2026-12-14T23:40:00+01:00",
       "title": "ORCL: Zahlen-8-K da",
-      "message": "Oracle hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cloud-Umsatz, Auftragsbestand und Ausgaben für KI-Rechenzentren prüfen (Termin unbestätigt): {link}"
+      "message": "Oracle hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cloud-Umsatz, Auftragsbestand und Ausgaben für KI-Rechenzentren prüfen, Telefonkonferenz 23:00: {link}"
+    },
+    {
+      "id": "nvda-8k-2026-12-08",
+      "type": "sec8k",
+      "ticker": "NVDA",
+      "repeat": true,
+      "active_from": "2026-12-08T00:00:00+01:00",
+      "active_until": "2026-12-08T23:59:00+01:00",
+      "title": "NVDA: neue Pflichtmitteilung (8-K)",
+      "message": "NVIDIA hat eine Pflichtmitteilung bei der SEC eingereicht ({zeit}, Punkte {wert}). Wegen der laufenden internen Untersuchung kann das kursbewegend sein (z. B. Personalwechsel 5.02 oder Bilanzkorrektur 4.02): {link}"
+    },
+    {
+      "id": "nvda-8k-2026-12-09",
+      "type": "sec8k",
+      "ticker": "NVDA",
+      "repeat": true,
+      "active_from": "2026-12-09T00:00:00+01:00",
+      "active_until": "2026-12-09T23:59:00+01:00",
+      "title": "NVDA: neue Pflichtmitteilung (8-K)",
+      "message": "NVIDIA hat eine Pflichtmitteilung bei der SEC eingereicht ({zeit}, Punkte {wert}). Heute endet die Frist für den verspäteten Quartalsbericht; Personalwechsel (5.02) oder Bilanzkorrektur (4.02) wären kursbewegend: {link}"
     }
   ]
 }
