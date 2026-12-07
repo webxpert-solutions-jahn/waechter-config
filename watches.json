@@ -2,90 +2,6 @@
   "hinweis": "Ereignis-Liste für den Wächter auf dem Agenturserver. Wird vom Trading-Radar gepflegt. Keine Zugangsdaten, kein ntfy-Thema.",
   "watches": [
     {
-      "id": "veev-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "VEEV",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "VEEV: Zahlen-8-K da",
-      "message": "Veeva hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Pharmafirmen: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "iot-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "IOT",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "IOT: Zahlen-8-K da",
-      "message": "Samsara hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Vernetzte Fahrzeuge/Anlagen: Jahres-Abo-Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "gwre-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "GWRE",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "GWRE: Zahlen-8-K da",
-      "message": "Guidewire hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Versicherungs-Software: Jahres-Abo-Umsatz und Ausblick prüfen: {link}"
-    },
-    {
-      "id": "docu-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "DOCU",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "DOCU: Zahlen-8-K da",
-      "message": "DocuSign hat Zahlen gemeldet ({zeit}). Wichtig: Ausblick fürs nächste Quartal und Umsatzwachstum – Link zu den Zahlen: {link}"
-    },
-    {
-      "id": "path-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "PATH",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "PATH: Zahlen-8-K da",
-      "message": "UiPath hat Zahlen gemeldet ({zeit}). Wichtig: wiederkehrender Umsatz (ARR) und Ausblick – Link: {link}"
-    },
-    {
-      "id": "s-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "S",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "S: Zahlen-8-K da",
-      "message": "SentinelOne hat Zahlen gemeldet ({zeit}). Wichtig: wiederkehrender Umsatz (ARR) und Ausblick – Link: {link}"
-    },
-    {
-      "id": "ttan-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "TTAN",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "TTAN: Zahlen-8-K da",
-      "message": "ServiceTitan hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Handwerksbetriebe: Umsatz und Ausblick prüfen: {link}"
-    },
-    {
       "id": "snps-zahlen-2026-12-08",
       "type": "sec8k",
       "ticker": "SNPS",
@@ -144,18 +60,6 @@
       "active_until": "2026-12-09T23:40:00+01:00",
       "title": "ADBE: Zahlen-8-K da",
       "message": "Adobe hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Bild und Design: Umsatz und Jahresausblick prüfen, Telefonkonferenz 23:00: {link}"
-    },
-    {
-      "id": "pd-zahlen-2026-12-03",
-      "type": "sec8k",
-      "ticker": "PD",
-      "items": [
-        "2.02"
-      ],
-      "active_from": "2026-12-03T21:55:00+01:00",
-      "active_until": "2026-12-04T01:30:00+01:00",
-      "title": "PD: Zahlen-8-K da",
-      "message": "PagerDuty hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für IT-Störungen: Umsatz und Ausblick prüfen, Telefonkonferenz 23:00: {link}"
     },
     {
       "id": "plab-zahlen-2026-12-09",
@@ -238,6 +142,18 @@
       "active_until": "2026-12-09T01:30:00+01:00",
       "title": "YEXT: Zahlen-8-K da",
       "message": "Yext hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software für Firmen-Einträge und KI-Suche: Umsatz und Jahresausblick prüfen (Uhrzeit unbestätigt): {link}"
+    },
+    {
+      "id": "orcl-zahlen-2026-12-14",
+      "type": "sec8k",
+      "ticker": "ORCL",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-14T21:55:00+01:00",
+      "active_until": "2026-12-14T23:40:00+01:00",
+      "title": "ORCL: Zahlen-8-K da",
+      "message": "Oracle hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Cloud-Umsatz, Auftragsbestand und Ausgaben für KI-Rechenzentren prüfen (Termin unbestätigt): {link}"
     }
   ]
 }
