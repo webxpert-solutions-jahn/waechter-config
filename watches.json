@@ -174,6 +174,42 @@
       "active_until": "2026-12-09T23:59:00+01:00",
       "title": "NVDA: neue Pflichtmitteilung (8-K)",
       "message": "NVIDIA hat eine Pflichtmitteilung bei der SEC eingereicht ({zeit}, Punkte {wert}). Heute endet die Frist für den verspäteten Quartalsbericht; Personalwechsel (5.02) oder Bilanzkorrektur (4.02) wären kursbewegend: {link}"
+    },
+    {
+      "id": "asys-zahlen-2026-12-09",
+      "type": "sec8k",
+      "ticker": "ASYS",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-09T21:55:00+01:00",
+      "active_until": "2026-12-09T23:40:00+01:00",
+      "title": "ASYS: Zahlen-8-K da",
+      "message": "Amtech Systems hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Kleiner Hersteller von Maschinen für die Chip-Fertigung: Umsatz und Ausblick prüfen, Telefonkonferenz 23:00: {link}"
+    },
+    {
+      "id": "dakt-zahlen-2026-12-09",
+      "type": "sec8k",
+      "ticker": "DAKT",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-09T21:55:00+01:00",
+      "active_until": "2026-12-09T23:40:00+01:00",
+      "title": "DAKT: Zahlen-8-K da",
+      "message": "Daktronics hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Große Bildschirme und Anzeigetafeln: Umsatz, Auftragsbestand und Ausblick prüfen, Telefonkonferenz 22:30: {link}"
+    },
+    {
+      "id": "mitk-zahlen-2026-12-10",
+      "type": "sec8k",
+      "ticker": "MITK",
+      "items": [
+        "2.02"
+      ],
+      "active_from": "2026-12-10T21:55:00+01:00",
+      "active_until": "2026-12-11T01:30:00+01:00",
+      "title": "MITK: Zahlen-8-K da",
+      "message": "Mitek Systems hat die Quartalszahlen bei der SEC eingereicht ({zeit}). Software gegen Scheck- und Ausweisbetrug: Umsatz und Jahresausblick prüfen (Uhrzeit unbestätigt): {link}"
     }
   ]
 }
